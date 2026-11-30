@@ -1,33 +1,31 @@
-name: 🐍 Generate Contribution Snake
+
+name: Generate Contribution Snake
 
 on:
   schedule:
-    - cron: "0 */12 * * *"   # runs every 12 hours
-  workflow_dispatch:           # manual trigger from Actions tab
+    - cron: "0 0 * * *"
+  workflow_dispatch:
   push:
     branches:
       - main
 
+permissions:
+  contents: write
+
 jobs:
   generate:
-    name: Generate Snake Animation
     runs-on: ubuntu-latest
-    timeout-minutes: 10
-
-    permissions:
-      contents: write
 
     steps:
-      - name: 🐍 Generate Snake (Light + Dark)
+      - name: Generate snake GIF
         uses: Platane/snk@v3
         with:
-          github_user_name: AdityaBadgujar
+          github_user_name: RandomKid24
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-snake.gif?color_snake=%2300FFC2&color_dots=%230D1117,%231D3557,%233B82F6,%231A5BFF,%23A5B4FC&color_background=%230D1117
 
-      - name: 🚀 Push to output branch
-        uses: crazy-max/ghaction-github-pages@v3
+      - name: Publish animation
+        uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
           build_dir: dist
