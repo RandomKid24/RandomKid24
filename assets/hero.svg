@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="260" viewBox="0 0 880 260" role="img" aria-label="Aditya Badgujar, co-founder at BeForth, full-stack engineer">
+<style>
+:root{--bg:#0D1117;--fg:#F0F6FC;--mut:#8B949E;--line:#1A5BFF;--grid:#ffffff14}
+@media (prefers-color-scheme:light){:root{--bg:#F6F8FA;--fg:#0D1117;--mut:#57606A;--grid:#0d111712}}
+.n{font:800 54px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:var(--fg);letter-spacing:-1px}
+.m{font:500 15px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:var(--mut)}
+.r{font:600 19px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:url(#g);opacity:0}
+.r1{animation:c 9s infinite}.r2{animation:c 9s 3s infinite}.r3{animation:c 9s 6s infinite}
+@keyframes c{0%{opacity:0;transform:translateY(8px)}6%,30%{opacity:1;transform:none}36%,100%{opacity:0;transform:translateY(-8px)}}
+.sweep{animation:s 4s ease-in-out infinite}
+@keyframes s{0%{transform:translateX(-130px);opacity:0}15%{opacity:1}85%{opacity:1}100%{transform:translateX(800px);opacity:0}}
+.in{opacity:0;animation:i .9s ease-out forwards}
+@keyframes i{to{opacity:1}}
+.cur{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.r1{opacity:1}.in{opacity:1}}
+</style>
+<defs>
+<linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#1A5BFF"/><stop offset="1" stop-color="#00C896"/></linearGradient>
+<linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#1A5BFF" stop-opacity="0"/><stop offset=".5" stop-color="#1A5BFF"/><stop offset="1" stop-color="#00FFC2" stop-opacity="0"/></linearGradient>
+<pattern id="p" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="var(--grid)" stroke-width="1"/></pattern>
+</defs>
+<rect width="880" height="260" rx="14" fill="var(--bg)"/>
+<rect width="880" height="260" rx="14" fill="url(#p)"/>
+<rect x=".5" y=".5" width="879" height="259" rx="14" fill="none" stroke="var(--line)" stroke-opacity=".5"/>
+<g class="in" style="animation-delay:.1s"><text x="48" y="62" class="m">~/beforth <tspan fill="#1A5BFF">$</tspan> whoami<tspan class="cur">_</tspan></text></g>
+<g class="in" style="animation-delay:.4s"><text x="48" y="130" class="n">ADITYA BADGUJAR</text></g>
+<clipPath id="k"><rect x="48" y="140" width="784" height="12"/></clipPath><g clip-path="url(#k)"><rect x="48" y="146" width="120" height="3" rx="1.5" fill="url(#l)" class="sweep"/></g>
+<rect x="48" y="146" width="784" height="1" fill="var(--grid)"/>
+<text x="48" y="190" class="r r1">Co-founder @ BeForth</text>
+<text x="48" y="190" class="r r2">Full-stack engineer</text>
+<text x="48" y="190" class="r r3">Software that fits the business</text>
+<g class="in" style="animation-delay:1s"><text x="48" y="232" class="m">ERP · CRM · HRMS · POS · automation — Nashik, India</text></g>
+</svg>
